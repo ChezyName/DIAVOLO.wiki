@@ -1,0 +1,2 @@
+# DIAVOLO IV
+Have you ever wanted to play Diablo? Thing is, the game is paid and you just wanna have something to play with friends without worrying about dealing with payments or getting hacked. Well, you've come to the right place partner, DIAVOLO is a carbon copy of Diablo but guess what? Its not only Free To Play (F2P) but also is like Elden Ring -- The Hit Game! Jump in and fight bosses with your friends!
