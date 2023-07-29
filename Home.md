@@ -15,6 +15,7 @@ Then type it in the IP Address Text Box, and select Join
 
 ## Movement & KeyBinds
 The Current Keybinds are as follows
+
 | Q  W  E  | R | LMB // RMB | SPACE |
 |---|---|---|---|---|---|
 | Basic Ability | Ultimate Ability | Movement | Dodge |
