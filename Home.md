@@ -16,42 +16,23 @@ Then type it in the IP Address Text Box, and select Join
 ## Movement & KeyBinds
 > Keybinds Can Be Changed In The Top Right By Pressing The Cog-Wheel In The Main-Menu
 
-The Current Binds for *KEYBOARD* Is:
-
-W A S D = Movement
-
-Mouse = Aim
-
-Q = Skill 1
-
-E = Skill 2
-
-L-Shift = Skill 3
-
-F = Ultimate
-
-Space = Dodge Roll
-
-Scroll = Zoom In // Out
-
-G = Emote
-
-The Current Binds for *Controller* Is:
-
-Left Stick = Movement
-
-Right Stick = Aim
-
-Left Bumper = Skill 1
-
-Left Trigger = Skill 2
-
-Right Bumper = Skill 3
-
-Right Trigger = Ultimate
-
-A // Face Button Down = Dodge Roll
-
-D-Pad Up // Down = Zoom In // Out
-
-D-Pad = Emote
+## The Current Binds for *KEYBOARD* Is:
+* W A S D = Movement
+* Mouse = Aim
+* Q = Skill 1
+* E = Skill 2
+* L-Shift = Skill 3
+* F = Ultimate
+* Space = Dodge Roll
+* Scroll = Zoom In // Out
+* G = Emote
+## The Current Binds for *Controller* Is:
+* Left Stick = Movement
+* Right Stick = Aim
+* Left Bumper = Skill 1
+* Left Trigger = Skill 2
+* Right Bumper = Skill 3
+* Right Trigger = Ultimate
+* A // Face Button Down = Dodge Roll
+* D-Pad Up // Down = Zoom In // Out
+* D-Pad = Emote
